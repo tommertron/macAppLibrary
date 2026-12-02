@@ -1,0 +1,9 @@
+{
+  "name": "XShots",
+  "description": "Native Mac app for designing complete app-store screenshot sets on a continuous canvas, with reusable device frames, localization, listing previews and batch PNG/JPEG export. Includes a local stdio MCP server. Requires macOS 14 or later; automatic translation requires macOS 15 or later. One-time three-day full trial, followed by a paid non-renewing seven-day pass or Pro Lifetime.",
+  "categories": [
+    "Graphics & Design"
+  ],
+  "developer": "SELFARK LTD",
+  "url": "https://selfark.com/xshots/"
+}
