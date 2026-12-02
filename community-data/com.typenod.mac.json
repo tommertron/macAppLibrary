@@ -1,0 +1,9 @@
+{
+  "name": "TypeNod",
+  "description": "Mac input method that previews on-device translations as you type and inserts them after confirmation. It also translates selected text and lets you re-edit an inserted translation. Requires macOS 26 or later and supported translation language resources. Paid lifetime Mac license; no free trial.",
+  "categories": [
+    "Productivity"
+  ],
+  "developer": "SELFARK LTD",
+  "url": "https://typenod.com/"
+}
