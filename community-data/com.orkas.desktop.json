@@ -1,0 +1,9 @@
+{
+  "name": "Orkas",
+  "description": "A local-first desktop workspace where Commander coordinates AI specialists on tasks using project files. Supports managed models or supported providers configured with your own key. The source is MIT-licensed. The desktop app is free, and model or optional service usage may cost extra.",
+  "categories": [
+    "Productivity"
+  ],
+  "developer": "Orkas AI",
+  "url": "https://orkas.ai/?source=gh_macapplib"
+}
