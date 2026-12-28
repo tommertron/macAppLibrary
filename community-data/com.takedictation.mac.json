@@ -1,0 +1,9 @@
+{
+  "name": "Take Dictation",
+  "description": "Dictate in English into Mac apps and insert cleaned-up text at the cursor. Take Dictation processes speech and cleanup on your Mac. Requires Apple silicon and macOS 26 or later. A 14-day trial is available without a card.",
+  "categories": [
+    "Productivity"
+  ],
+  "developer": "Shifted Music LLC",
+  "url": "https://takedictation.com/"
+}
